@@ -1,0 +1,77 @@
+[
+  {
+    "id": "usr_001",
+    "username": "alex_chen",
+    "full_name": "Alex Chen",
+    "email": "alex.chen@example.com",
+    "phone": "+852 9123 4567",
+    "role": "admin",
+    "is_active": true,
+    "created_at": "2025-03-14T08:30:00Z",
+    "address": {
+      "district": "Kwun Tong",
+      "city": "Hong Kong",
+      "country": "China"
+    }
+  },
+  {
+    "id": "usr_002",
+    "username": "sarah_wong",
+    "full_name": "Sarah Wong",
+    "email": "sarah.wong@example.com",
+    "phone": "+852 6234 5678",
+    "role": "editor",
+    "is_active": true,
+    "created_at": "2025-07-22T14:15:30Z",
+    "address": {
+      "district": "Wan Chai",
+      "city": "Hong Kong",
+      "country": "China"
+    }
+  },
+  {
+    "id": "usr_003",
+    "username": "david_lam",
+    "full_name": "David Lam",
+    "email": "david.lam@example.com",
+    "phone": "+852 5345 6789",
+    "role": "user",
+    "is_active": false,
+    "created_at": "2026-01-10T11:05:45Z",
+    "address": {
+      "district": "Sha Tin",
+      "city": "Hong Kong",
+      "country": "China"
+    }
+  },
+  {
+    "id": "usr_004",
+    "username": "emily_cheung",
+    "full_name": "Emily Cheung",
+    "email": "emily.cheung@example.com",
+    "phone": "+852 9456 7890",
+    "role": "user",
+    "is_active": true,
+    "created_at": "2026-06-05T19:45:10Z",
+    "address": {
+      "district": "Tsim Sha Tsui",
+      "city": "Hong Kong",
+      "country": "China"
+    }
+  },
+  {
+    "id": "usr_005",
+    "username": "michael_ho",
+    "full_name": "Michael Ho",
+    "email": "michael.ho@example.com",
+    "phone": "+852 6567 8901",
+    "role": "moderator",
+    "is_active": true,
+    "created_at": "2026-11-18T03:20:00Z",
+    "address": {
+      "district": "Central",
+      "city": "Hong Kong",
+      "country": "China"
+    }
+  }
+]
